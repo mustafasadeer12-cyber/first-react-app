@@ -1,0 +1,9 @@
+.PokemonCards {
+  border: 1px solid black;
+  width: 400px;
+  margin: 0 auto;
+}
+
+.PokemonCards img {
+  width: 300px;
+}
